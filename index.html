@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>the wonders of musical tuning</title>
+    <link rel="stylesheet" href="playAreaStyle.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1 id="title">How does tuning actually work in music</h1>
+    <h1 id="title">How does tuning actually work in music?</h1>
     <div class="preface">
     <p><u>a small preface:</u><br>
         the world as we know it revolves around one main musical system of organising
@@ -21,9 +22,77 @@
         <a href="explanation.html">see more at the explanation</a>
     </button>
     </div>
-
     <div class="playArea">
-            
+        <div class="keyboard" aria-label="Two octave piano keyboard">
+        <div class="white-keys" aria-label="Natural notes">
+            <button type="button" id="c1" class="white-key">C</button>
+            <button type="button" id="d1" class="white-key">D</button>
+            <button type="button" id="e1" class="white-key">E</button>
+            <button type="button" id="f1" class="white-key">F</button>
+            <button type="button" id="g1" class="white-key">G</button>
+            <button type="button" id="a1" class="white-key">A</button>
+            <button type="button" id="b1" class="white-key">B</button>
+            <button type="button" id="c2" class="white-key">C</button>
+            <button type="button" id="d2" class="white-key">D</button>
+            <button type="button" id="e2" class="white-key">E</button>
+            <button type="button" id="f2" class="white-key">F</button>
+            <button type="button" id="g2" class="white-key">G</button>
+            <button type="button" id="a2" class="white-key">A</button>
+            <button type="button" id="b2" class="white-key">B</button>
+            <button type="button" id="c3" class="white-key">C</button>
+        </div>
+
+        <div class="black-keys" aria-label="Accidental notes">
+            <div class="black-key" style="--left: 4.0%">
+                <button type="button" id="cs1" class="accidental sharp">C#</button>
+                <button type="button" id="db1" class="accidental flat">Db</button>
+            </div>
+            <div class="black-key" style="--left: 10.666667%">
+                <button type="button" id="ds1" class="accidental sharp">D#</button>
+                <button type="button" id="eb1" class="accidental flat">Eb</button>
+            </div>
+            <div class="black-key" style="--left: 24.0%">
+                <button type="button" id="fs1" class="accidental sharp">F#</button>
+                <button type="button" id="gb1" class="accidental flat">Gb</button>
+            </div>
+            <div class="black-key" style="--left: 30.666667%">
+                <button type="button" id="gs1" class="accidental sharp">G#</button>
+                <button type="button" id="ab1" class="accidental flat">Ab</button>
+            </div>
+            <div class="black-key" style="--left: 37.333333%">
+                <button type="button" id="as1" class="accidental sharp">A#</button>
+                <button type="button" id="bb1" class="accidental flat">Bb</button>
+            </div>
+            <div class="black-key" style="--left: 51.333333%">
+                <button type="button" id="cs2" class="accidental sharp">C#</button>
+                <button type="button" id="db2" class="accidental flat">Db</button>
+            </div>
+            <div class="black-key" style="--left: 58.0%">
+                <button type="button" id="ds2" class="accidental sharp">D#</button>
+                <button type="button" id="eb2" class="accidental flat">Eb</button>
+            </div>
+            <div class="black-key" style="--left: 71.333333%">
+                <button type="button" id="fs2" class="accidental sharp">F#</button>
+                <button type="button" id="gb2" class="accidental flat">Gb</button>
+            </div>
+            <div class="black-key" style="--left: 78.0%">
+                <button type="button" id="gs2" class="accidental sharp">G#</button>
+                <button type="button" id="ab2" class="accidental flat">Ab</button>
+            </div>
+            <div class="black-key" style="--left: 84.666667%">
+                <button type="button" id="as2" class="accidental sharp">A#</button>
+                <button type="button" id="bb2" class="accidental flat">Bb</button>
+            </div>
+        </div>
+        </div>
+        <form name="settings" method="get">
+        <input type="checkbox" name="settings" id="hold"> <label for="hold">hold</label> <br>
+        <input type="radio" name="settings" id="major"> <label for="major">major</label> <br>
+        <input type="radio" name="settings" id="minor"> <label for="minor">minor</label> <br>
+        <input type="radio" name="settings" id="equal"> <label for="equal">equal temperament</label> <br>
+        <input type="radio" name="settings" id="pythagorean"> <label for="pythagorean">pythagorean</label> <br>
+        <button type="submit" name="settings">save preferences</button>
+        </form>
     </div>
 
 

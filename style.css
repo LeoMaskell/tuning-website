@@ -1,0 +1,23 @@
+body {
+    justify-content: center;
+    align-content: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+p {
+    font-size: small;
+}
+
+.preface {
+    padding: 5%;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+}
+
+#title {
+    font-size: 800;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 0px 20px 0px 20px;
+    text-align: center;
+}
