@@ -10,7 +10,7 @@
 <body>
     <h1 id="title">How does tuning actually work in music?</h1>
     <div class="preface">
-    <p><u>a small preface:</u><br>
+    <p><u><b>a small preface:</b></u><br>
         the world as we know it revolves around one main musical system of organising
         notes, which we call equal temperament. it consists of 12 equally spaced semitones
         which are seperated into octaves. this is how instruments like the piano are normally
@@ -85,14 +85,56 @@
             </div>
         </div>
         </div>
-        <form name="settings" method="get">
-        <input type="checkbox" name="settings" id="hold"> <label for="hold">hold</label> <br>
-        <input type="radio" name="settings" id="major"> <label for="major">major</label> <br>
-        <input type="radio" name="settings" id="minor"> <label for="minor">minor</label> <br>
-        <input type="radio" name="settings" id="equal"> <label for="equal">equal temperament</label> <br>
-        <input type="radio" name="settings" id="pythagorean"> <label for="pythagorean">pythagorean</label> <br>
-        <button type="submit" name="settings">save preferences</button>
+        <form name="settings">
+            <fieldset>
+                <legend>settings</legend>
+                <input type="checkbox" name="hold" id="hold" checked> <label for="hold">hold</label> <br>
+                <label for="temp">temperament: </label>
+                <select name="temp" id="temp">
+                    <option type="radio" name="settings" value="major">major</option>
+                    <option type="radio" name="settings" value="minor">minor</option>
+                    <option type="radio" name="settings" value="equal" selected>equal temperament</option>
+                    <option type="radio" name="settings" value="pythagorean">pythagorean</option>
+                </select><br>
+                <label for="waveform">Wave:</label>
+                <select id="waveform">
+                    <option value="sine">Sine</option>
+                    <option value="square" selected>Square</option>
+                    <option value="Sawtooth">Sawtoooth</option>
+                    <option value="Triangle">Triangle</option>
+                </select><br>
+<!--                <button type="submit" name="settings">save preferences</button>-->
+            </form>
+            <form name="key-change">
+                <fieldset>
+                    <legend>key</legend>
+                    <input type="radio" name="key" id="kc" value="C" checked> <label for="kc">C</label>
+                    <input type="radio" name="key" id="kcs" value="C#"> <label for="kcs">C#</label>
+                    <input type="radio" name="key" id="kdb" value="Db"> <label for="kdb">Db</label>
+                    <input type="radio" name="key" id="kd" value="D"> <label for="kd">D</label>
+                    <input type="radio" name="key" id="kds" value="D#"> <label for="kds">D#</label>
+                    <input type="radio" name="key" id="keb" value="Eb"> <label for="keb">Eb</label>
+                    <input type="radio" name="key" id="ke" value="E"> <label for="ke">E</label>
+                    <input type="radio" name="key" id="kf" value="F"> <label for="kf">F</label>
+                    <input type="radio" name="key" id="kfs" value="F#"> <label for="kfs">F#</label>
+                    <input type="radio" name="key" id="kgb" value="Gb"> <label for="kgb">Gb</label>
+                    <input type="radio" name="key" id="kg" value="G"> <label for="kg">G</label>
+                <input type="radio" name="key" id="kgs" value="G#"> <label for="kgs">G#</label>
+                <input type="radio" name="key" id="kab" value="Ab"> <label for="kab">Ab</label>
+                <input type="radio" name="key" id="ka" value="A"> <label for="ka">A</label>
+                <input type="radio" name="key" id="kas" value="A#"> <label for="kas">A#</label>
+                <input type="radio" name="key" id="kbb" value="Bb"> <label for="kbb">Bb</label>
+                <input type="radio" name="key" id="kb" value="B"> <label for="kb">B</label><br>
+<!--                <button type="submit">change key</button>-->
+            </fieldset>
         </form>
+        
+        </fieldset>
+
+
+
+        <canvas id="oscillatorCanvas"></canvas>
+        <canvas id="dissonanceCurve"></canvas>
     </div>
 
 
